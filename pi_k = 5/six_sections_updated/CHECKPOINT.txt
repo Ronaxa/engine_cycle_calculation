@@ -1,0 +1,6 @@
+Current drawing: ST_SA_RK_updated_profiles.dxf (mm, 1:1).
+Data: sections.json. Rebuild and verify: export_dxf.py.
+RK root: approved overlap_trial contour; throat 3.641 mm versus baseline 3.814 mm.
+RK middle: middle_smooth_back contour, auxiliary circle D1 mm; axial open strip 0.209 mm remains; throat 4.000 mm.
+SA and RK tip retained from previous set. Velocity triangles unchanged.
+Other overlap_trial variants are historical experiments, not this current drawing.

@@ -1,0 +1,13 @@
+{
+  "sections": 6,
+  "units": "mm",
+  "scale": "1:1",
+  "audit_errors": 0,
+  "max_roundtrip_error_mm": 4.263256414560601e-14,
+  "entity_counts": {
+    "SPLINE": 15,
+    "ARC": 18,
+    "CIRCLE": 6,
+    "TEXT": 21
+  }
+}

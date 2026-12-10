@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "overlap_mm": 0.04912049262864038,
+  "throat_mm": 4.000454184774214,
+  "throat_before_mm": 3.999214681838235,
+  "aux_center_mm": [
+    1.15,
+    -0.10396589664139433
+  ],
+  "aux_diameter_mm": 1.0,
+  "aux_clearance_mm": 0.0006038743161617122,
+  "max_diameter_mm": 1.7144493580890605,
+  "main_circle_clearance_mm": -0.0004733326028696361
+}
