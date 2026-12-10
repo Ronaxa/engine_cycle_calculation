@@ -1,0 +1,66 @@
+{
+  "status": "preliminary_sizing_not_validated_profiles",
+  "assumptions": [
+    "Mean ba fixed by agreed height/aspect ratios",
+    "Existing chord stagger angles retained provisionally",
+    "Spanwise endpoint widths are design choices, not textbook limits",
+    "Pitch and throat require reselection/check; existing DXF unchanged",
+    "0.22 ba root station must be recomputed; thickness and edge dimensions not automatically rescaled"
+  ],
+  "sections": [
+    {
+      "row": "СА2",
+      "section": 0,
+      "ba_mm": 9.8,
+      "chord_mm": 13.413623025765244,
+      "gamma_deg": 46.936761676570526,
+      "height_over_ba": 2.1632653061224487,
+      "pitch_over_chord": 0.7825937855742741
+    },
+    {
+      "row": "СА2",
+      "section": 2,
+      "ba_mm": 10.6,
+      "chord_mm": 14.35915842430575,
+      "gamma_deg": 47.578717713936875,
+      "height_over_ba": 2.0,
+      "pitch_over_chord": 0.8806826734953788
+    },
+    {
+      "row": "СА2",
+      "section": 4,
+      "ba_mm": 11.4,
+      "chord_mm": 14.917020033159407,
+      "gamma_deg": 49.83833417302394,
+      "height_over_ba": 1.8596491228070173,
+      "pitch_over_chord": 0.9917735583672919
+    },
+    {
+      "row": "РК2",
+      "section": 0,
+      "ba_mm": 11.4,
+      "chord_mm": 11.58138497841584,
+      "gamma_deg": 79.8462493782542,
+      "height_over_ba": 1.8579035438596492,
+      "pitch_over_chord": 0.780514879141732
+    },
+    {
+      "row": "РК2",
+      "section": 2,
+      "ba_mm": 8.47204016,
+      "chord_mm": 10.865885707542667,
+      "gamma_deg": 51.232350180860074,
+      "height_over_ba": 2.5,
+      "pitch_over_chord": 1.002012723967739
+    },
+    {
+      "row": "РК2",
+      "section": 4,
+      "ba_mm": 6.4,
+      "chord_mm": 10.747684708331949,
+      "gamma_deg": 36.546650144505264,
+      "height_over_ba": 3.3093906875,
+      "pitch_over_chord": 1.1850057497200661
+    }
+  ]
+}

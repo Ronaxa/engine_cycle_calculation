@@ -1,0 +1,132 @@
+[
+  {
+    "row": "СА2",
+    "section": "Втулка",
+    "throat_target_mm": 3.6191434791591117,
+    "clearance_mm": 3.619143839898091,
+    "thickness_target_mm": 1.7438690160243382,
+    "thickness_actual_mm": 1.7438044800009367,
+    "max_circle_center_axial_circumferential_mm": [
+      4.627366467354564,
+      -0.5144901376280258
+    ],
+    "numerical_MIC_diameter_mm": 1.7438044800009367,
+    "numerical_MIC_center_mm": [
+      4.627366467354564,
+      -0.5144901376280258
+    ],
+    "throat_curvature_jump": 0.0,
+    "additional_G2_jumps": [],
+    "thickness_axial_fraction": 0.47218025177087386,
+    "valid": true
+  },
+  {
+    "row": "СА2",
+    "section": "Среднее",
+    "throat_target_mm": 5.1152600430870825,
+    "clearance_mm": 5.115260076335355,
+    "thickness_target_mm": 2.2283814344634476,
+    "thickness_actual_mm": 2.2283477090175805,
+    "max_circle_center_axial_circumferential_mm": [
+      4.380592484608977,
+      -0.025162955304241383
+    ],
+    "numerical_MIC_diameter_mm": 2.2283477090175805,
+    "numerical_MIC_center_mm": [
+      4.380592484608977,
+      -0.025162955304241383
+    ],
+    "throat_curvature_jump": 1.1102230246251565e-16,
+    "additional_G2_jumps": [],
+    "thickness_axial_fraction": 0.34618711275896696,
+    "valid": true
+  },
+  {
+    "row": "СА2",
+    "section": "Периферия",
+    "throat_target_mm": 6.800585205826015,
+    "clearance_mm": 6.800585270726081,
+    "thickness_target_mm": 2.6379762685908403,
+    "thickness_actual_mm": 2.6378801486223713,
+    "max_circle_center_axial_circumferential_mm": [
+      4.583641168713267,
+      0.4072836844488275
+    ],
+    "numerical_MIC_diameter_mm": 2.6378801486223713,
+    "numerical_MIC_center_mm": [
+      4.583641168713267,
+      0.4072836844488275
+    ],
+    "throat_curvature_jump": -4.85722573273506e-17,
+    "additional_G2_jumps": [],
+    "thickness_axial_fraction": 0.2955727577209472,
+    "valid": true
+  },
+  {
+    "row": "РК2",
+    "section": "Втулка",
+    "throat_target_mm": 4.873926425729981,
+    "clearance_mm": 4.873927665057954,
+    "thickness_target_mm": 2.8590429,
+    "thickness_actual_mm": 2.8590429,
+    "max_circle_center_axial_circumferential_mm": [
+      3.5521420000000004,
+      1.3912809546674405
+    ],
+    "numerical_MIC_diameter_mm": 2.8590397819191082,
+    "numerical_MIC_center_mm": [
+      3.612021904516219,
+      1.3912793652031354
+    ],
+    "throat_curvature_jump": -2.7755575615628914e-16,
+    "additional_G2_jumps": [
+      1.020130399424779e-11,
+      2.7755575615628914e-16,
+      3.205705848605379e-14
+    ],
+    "thickness_axial_fraction": 0.22,
+    "valid": true
+  },
+  {
+    "row": "РК2",
+    "section": "Среднее",
+    "throat_target_mm": 5.110111840050858,
+    "clearance_mm": 5.110112409868973,
+    "thickness_target_mm": 1.692977,
+    "thickness_actual_mm": 1.6929565639879058,
+    "max_circle_center_axial_circumferential_mm": [
+      5.891824722290039,
+      -1.8101215722063513
+    ],
+    "numerical_MIC_diameter_mm": 1.6929565639879058,
+    "numerical_MIC_center_mm": [
+      5.891824722290039,
+      -1.8101215722063513
+    ],
+    "throat_curvature_jump": -2.7755575615628914e-17,
+    "additional_G2_jumps": [],
+    "thickness_axial_fraction": 0.4909853935241699,
+    "valid": true
+  },
+  {
+    "row": "РК2",
+    "section": "Периферия",
+    "throat_target_mm": 5.268677823504633,
+    "clearance_mm": 5.268677831573489,
+    "thickness_target_mm": 1.51628,
+    "thickness_actual_mm": 1.516267995097922,
+    "max_circle_center_axial_circumferential_mm": [
+      3.2845918354488495,
+      -2.6037432522343864
+    ],
+    "numerical_MIC_diameter_mm": 1.516267995097922,
+    "numerical_MIC_center_mm": [
+      3.2845918354488495,
+      -2.6037432522343864
+    ],
+    "throat_curvature_jump": 1.1102230246251565e-16,
+    "additional_G2_jumps": [],
+    "thickness_axial_fraction": 0.36377843145483485,
+    "valid": true
+  }
+]

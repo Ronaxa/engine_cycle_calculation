@@ -1,0 +1,50 @@
+{
+  "section": "РК среднее",
+  "source": "textbook_RK/parameters.json",
+  "diameter_before_mm": 1.1706275699614952,
+  "diameter_after_mm": 1.4000000034512003,
+  "center_before_mm": [
+    3.38728831882653,
+    -1.2996330842906711
+  ],
+  "center_after_mm": [
+    3.38740547337125,
+    -1.2997313706529467
+  ],
+  "area_before_mm2": 10.712743692874033,
+  "area_after_mm2": 12.025260806807296,
+  "throat_before_mm": 3.9992179241987564,
+  "throat_after_mm": 3.9992141040794125,
+  "pitch_mm": 8.520846140642139,
+  "chord_mm": 11.467372335220471,
+  "thickness_ratio": 0.12208551030921802,
+  "flow": {
+    "r1": 62.3822,
+    "r2": 62.3822,
+    "c1": 417.7681,
+    "c1a": 163.738,
+    "c1u": 384.3437,
+    "u1": 424.6225,
+    "w1": 168.6195,
+    "alpha1": 23.075,
+    "beta1": 103.8201,
+    "c2": 225.6982,
+    "c2a": 225.6982,
+    "c2u": 0.0,
+    "u2": 424.6225,
+    "w2": 480.8783,
+    "alpha2": 90.0,
+    "beta2": 27.9918
+  },
+  "control_offsets_mm": [
+    0.3173988939427273,
+    0.5100291469193952,
+    -0.5357240253133976,
+    -0.07661252489119841,
+    -0.1898648576359515,
+    0.062673183611545,
+    -0.42686019523644236,
+    -0.360767862063086
+  ],
+  "note": "Smooth quintic contour adjustment at fixed end positions and tangents; zero incidence/deviation assumption retained."
+}

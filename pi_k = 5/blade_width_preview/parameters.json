@@ -1,0 +1,110 @@
+[
+  {
+    "row": "СА2",
+    "section": "Втулка",
+    "ba_mm": 9.8,
+    "chord_mm": 13.413623025765244,
+    "gamma_deg": 46.936761676570526,
+    "scale": 1.0,
+    "pitch_mm": 10.49741802199987,
+    "measured_gap_mm": 3.6191435476715905,
+    "diameter_le_mm": 0.732316524,
+    "diameter_te_mm": 0.5,
+    "max_thickness_mm": 1.7438044800009367,
+    "max_circle_center_mm": [
+      4.627366467354564,
+      -0.5144901376280258
+    ],
+    "status": "scaled_geometry_preview_not_aerodynamic_redesign"
+  },
+  {
+    "row": "СА2",
+    "section": "Среднее",
+    "ba_mm": 10.6,
+    "chord_mm": 14.35915842430575,
+    "gamma_deg": 47.578717713936875,
+    "scale": 0.837691113277022,
+    "pitch_mm": 12.645862030261279,
+    "measured_gap_mm": 5.546088385629923,
+    "diameter_le_mm": 0.6134550442607188,
+    "diameter_te_mm": 0.418845556638511,
+    "max_thickness_mm": 1.8666670731352384,
+    "max_circle_center_mm": [
+      3.6695833952450494,
+      -0.02107878404214991
+    ],
+    "status": "scaled_geometry_preview_not_aerodynamic_redesign"
+  },
+  {
+    "row": "СА2",
+    "section": "Периферия",
+    "ba_mm": 11.4,
+    "chord_mm": 14.917020033159407,
+    "gamma_deg": 49.83833417302394,
+    "scale": 0.735120685497443,
+    "pitch_mm": 14.794306038522683,
+    "measured_gap_mm": 7.499859004416884,
+    "diameter_le_mm": 0.5383410251239847,
+    "diameter_te_mm": 0.3675603427487215,
+    "max_thickness_mm": 1.9391602631153746,
+    "max_circle_center_mm": [
+      3.369529438018798,
+      0.2994026613039464
+    ],
+    "status": "scaled_geometry_preview_not_aerodynamic_redesign"
+  },
+  {
+    "row": "РК2",
+    "section": "Втулка",
+    "ba_mm": 11.4,
+    "chord_mm": 11.58138497841584,
+    "gamma_deg": 79.8462493782542,
+    "scale": 0.7060528548689776,
+    "pitch_mm": 9.03944329672211,
+    "measured_gap_mm": 5.707654422743277,
+    "diameter_le_mm": 0.798,
+    "diameter_te_mm": 0.3530264274344888,
+    "max_thickness_mm": 2.018635401737881,
+    "max_circle_center_mm": [
+      2.508,
+      0.982317889967783
+    ],
+    "status": "scaled_geometry_preview_not_aerodynamic_redesign"
+  },
+  {
+    "row": "РК2",
+    "section": "Среднее",
+    "ba_mm": 8.47204016,
+    "chord_mm": 10.865885707542667,
+    "gamma_deg": 51.232350180860074,
+    "scale": 0.7060033466666668,
+    "pitch_mm": 10.88775573613695,
+    "measured_gap_mm": 5.99357952595298,
+    "diameter_le_mm": 0.5930428112000002,
+    "diameter_te_mm": 0.3530016733333334,
+    "max_thickness_mm": 1.1952329999367626,
+    "max_circle_center_mm": [
+      4.159647971910172,
+      -1.2779518878512124
+    ],
+    "status": "scaled_geometry_preview_not_aerodynamic_redesign"
+  },
+  {
+    "row": "РК2",
+    "section": "Периферия",
+    "ba_mm": 6.4,
+    "chord_mm": 10.747684708331949,
+    "gamma_deg": 36.546650144505264,
+    "scale": 0.7088192621634494,
+    "pitch_mm": 12.736068175551791,
+    "measured_gap_mm": 6.249634877299727,
+    "diameter_le_mm": 0.448,
+    "diameter_te_mm": 0.3544096310817247,
+    "max_thickness_mm": 1.0747599615273618,
+    "max_circle_center_mm": [
+      2.3281819613109436,
+      -1.8455833709118379
+    ],
+    "status": "scaled_geometry_preview_not_aerodynamic_redesign"
+  }
+]

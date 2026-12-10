@@ -1,0 +1,10 @@
+Checkpoint 2026-12-10
+Current overview: six_sections_current/six_sections.png
+Current exact contours and dimensions: six_sections_current/sections.json
+Rebuild overview: textbook_RK/draw_all_six.py
+RK root: approved original textbook_RK geometry, WITHOUT root_circle_down_left trial.
+RK middle: textbook_RK/middle_thicker, maximum inscribed diameter 1.40 mm.
+RK tip: textbook_RK baseline.
+SA: previous sketches from six_sections_full_tail; not yet rebuilt with textbook method.
+Velocity triangles were not changed during this geometry work.
+Other trial directories are historical alternatives, not the approved current set.

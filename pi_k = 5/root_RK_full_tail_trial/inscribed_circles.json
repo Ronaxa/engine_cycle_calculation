@@ -1,0 +1,37 @@
+[
+  {
+    "axial_mm": 3.083504354953766,
+    "circumferential_mm": 1.4717644492235005,
+    "diameter_mm": 3.7176824941036704
+  },
+  {
+    "axial_mm": 4.5,
+    "circumferential_mm": 0.8430554754223145,
+    "diameter_mm": 2.6239860938698074
+  },
+  {
+    "axial_mm": 5.8,
+    "circumferential_mm": 0.08662909532302336,
+    "diameter_mm": 1.7331260955452803
+  },
+  {
+    "axial_mm": 7.1,
+    "circumferential_mm": -0.9558813458894918,
+    "diameter_mm": 1.4299796468305133
+  },
+  {
+    "axial_mm": 8.4,
+    "circumferential_mm": -2.3176887156416512,
+    "diameter_mm": 1.4277636707919594
+  },
+  {
+    "axial_mm": 9.7,
+    "circumferential_mm": -4.047370773273048,
+    "diameter_mm": 1.0248351335432055
+  },
+  {
+    "axial_mm": 10.6,
+    "circumferential_mm": -5.506845308801933,
+    "diameter_mm": 0.5645812582688431
+  }
+]

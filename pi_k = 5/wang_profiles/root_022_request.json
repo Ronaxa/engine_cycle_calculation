@@ -1,0 +1,9 @@
+{
+  "status": "target_only_not_validated_blade",
+  "axial_fraction": 0.22,
+  "center_axial_mm": 3.5521420000000004,
+  "diameter_mm": 2.8590429,
+  "illustration_center_circumferential_mm": 1.7626580276855404,
+  "existing_profile_clearance_diameter_at_target_mm": 1.8758187561845119,
+  "note": "Illustration coordinate y maximizes distance to original boundary; not an accepted new blade center. Wang search preserving thickness and throat produced unwanted inflections."
+}

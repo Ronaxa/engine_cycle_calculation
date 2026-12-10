@@ -1,0 +1,46 @@
+{
+  "source": "textbook_RK/parameters.json, root",
+  "description": "Local C2 smooth deformation of textbook parabolas; not a new flow calculation",
+  "requested_shift_axial_circumferential_mm": [
+    0.15,
+    0.15
+  ],
+  "old_center_mm": [
+    4.564725622148817,
+    2.176290874331099
+  ],
+  "new_center_mm": [
+    4.7154847006107845,
+    2.326346307084686
+  ],
+  "old_diameter_mm": 2.974478134248019,
+  "new_diameter_mm": 2.9744782180913254,
+  "old_area_mm2": 23.678123953837634,
+  "new_area_mm2": 23.682064922318364,
+  "old_throat_mm": 3.8143291070705576,
+  "new_throat_mm": 3.811251241315276,
+  "old_beta2_grid_deg": 32.62766717927921,
+  "new_beta2_grid_deg": 32.598071761035506,
+  "pitch_mm": 7.074347610141447,
+  "flow": {
+    "r1": 51.7922,
+    "r2": 51.7922,
+    "c1": 491.035,
+    "c1a": 163.738,
+    "c1u": 462.9312,
+    "u1": 352.5383,
+    "w1": 197.4759,
+    "alpha1": 19.4786,
+    "beta1": 56.012,
+    "c2": 225.6982,
+    "c2a": 225.6982,
+    "c2u": 0.0,
+    "u2": 352.5383,
+    "w2": 418.5964,
+    "alpha2": 90.0,
+    "beta2": 32.6277
+  },
+  "blade_inlet_deg": 56.012,
+  "blade_outlet_deg": 32.6277,
+  "unchanged_ends": true
+}
