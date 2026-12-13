@@ -6,7 +6,7 @@
 
 Курсовой проект · Python / Jupyter · Расчётные ведомости PDF · Чертежи DXF
 
-[Треугольники скоростей](actual/st_velocity_triangles/st_velocity_triangles.ipynb) · [Лист 1 А1](output/pdf/ST_53272_Z48_sheet_1_manual_SA.pdf) · [Меридиональная схема](output/meridional_pi5_sheet_1.png) · [Учебные пособия](books/)
+[Треугольники скоростей](actual/st_velocity_triangles/st_velocity_triangles.ipynb) · [Рабочие листы А1](A1_lists/) · [Меридиональная схема](output/meridional_pi5_sheet_1.png) · [Учебные пособия](books/)
 
 </div>
 
@@ -63,7 +63,7 @@
 
 | Результат | Файл |
 | :--- | :--- |
-| Лист 1 А1 с актуальными профилями и треугольниками | [PDF](output/pdf/ST_53272_Z48_sheet_1_manual_SA.pdf) · [DXF](actual/st_velocity_triangles/ST_53272_Z48_sheet_1_manual_SA.dxf) · [Предпросмотр](actual/st_velocity_triangles/ST_53272_Z48_sheet_1_manual_SA.png) |
+| Автоматическая выгрузка листа 1 | [PDF](output/CDW/Лопатки_A1_35_55.pdf) · [CDW](output/CDW/Лопатки_A1_35_55.cdw) · [Предпросмотр](output/CDW/Лопатки_A1_35_55.png) |
 | Меридиональная схема ТК и СТ | [Схема и размеры](output/meridional_pi5_sheet_1.png) |
 | Радиальный расчёт и треугольники скоростей | [Ноутбук](actual/st_velocity_triangles/st_velocity_triangles.ipynb) |
 
@@ -105,6 +105,14 @@ py -m venv .venv
 
 Сборка вычисляет шаг решётки, размеры, измеренные горла и углы треугольников, создаёт лист А1 в DXF и PDF и выводит расхождения с требуемыми по треугольникам горлами. Для новой рабочей точки треугольники и контуры должны быть рассчитаны заранее. Из Python доступна функция `sheet_1.build_sheet_1(parameters, dxf_path)`.
 
+## Рабочие листы А1
+
+Актуальные чертежи храним и обновляем вручную в [A1_lists](A1_lists/). При проверке проекта используйте версии из этой папки. В `output/` сохраняются автоматические выгрузки, которые могут отличаться от рабочих чертежей.
+
+[Лист 1](A1_lists/лист1.cdw) · [Лист 2](A1_lists/Лист2.cdw) · [Лист 3](A1_lists/Лист3.cdw) · [Лист 4](A1_lists/Лист4.cdw)
+
+[Расчёт на прочность](A1_lists/Расчёт%20на%20прочность.cdw) · [Лопатка СТ](A1_lists/Лопатка%20СТ.m3d) · [Профили](A1_lists/профили.frw)
+
 ## Структура репозитория
 
 ~~~text
@@ -118,6 +126,7 @@ engine_cycle_calculation/
 │   ├── textbook_RK/                     # параболическое построение профиля
 │   ├── blade_sections_complete_022/     # исходная геометрия СА
 │   └── six_sections_Z34/                 # исходные осевые ширины сечений
+├── A1_lists/                            # рабочие листы А1 и модели КОМПАС
 ├── output/                              # меридиональная схема и лист 1 в PDF
 ├── OLD/                                 # предыдущие версии, пробы и документы
 └── books/                               # учебные пособия по расчёту и профилированию
