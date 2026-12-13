@@ -1,0 +1,41 @@
+[
+  {
+    "section": "Втулка",
+    "pitch_mm": 9.571176178426663,
+    "target_gap_mm": 5.1605677335175475,
+    "measured_gap_mm": 5.1605677335175475,
+    "gap_with_original_profile_at_Z34_mm": 5.363708888909732,
+    "design_beta2_deg": 32.6277,
+    "effective_beta2_deg": 32.6277,
+    "max_thickness_mm": 3.1813462049617613,
+    "area_mm2": 23.717535534729905,
+    "local_expansion_factor": 1.026406090547194,
+    "throat_on_trailing_edge": true
+  },
+  {
+    "section": "Среднее",
+    "pitch_mm": 11.528203602045247,
+    "target_gap_mm": 5.410706946492164,
+    "measured_gap_mm": 5.410706946492079,
+    "gap_with_original_profile_at_Z34_mm": 6.067914412788783,
+    "design_beta2_deg": 27.9918,
+    "effective_beta2_deg": 27.99179999999952,
+    "max_thickness_mm": 1.5362771287957793,
+    "area_mm2": 11.332946641326998,
+    "local_expansion_factor": 1.0,
+    "throat_on_trailing_edge": true
+  },
+  {
+    "section": "Периферия",
+    "pitch_mm": 13.485249505620615,
+    "target_gap_mm": 5.578638599246936,
+    "measured_gap_mm": 5.578638599246938,
+    "gap_with_original_profile_at_Z34_mm": 6.450092818161225,
+    "design_beta2_deg": 24.4365,
+    "effective_beta2_deg": 24.436500000000006,
+    "max_thickness_mm": 0.8710021331376149,
+    "area_mm2": 8.906222114776028,
+    "local_expansion_factor": 1.0,
+    "throat_on_trailing_edge": true
+  }
+]
