@@ -85,7 +85,7 @@ def build_sheet_sections():
     tip_curves = build_curved_tip(tip)
     sections[3:] = [
         rotor_section(root, root_curves, root_center, ROOT_DIAMETER, (-1, 2)),
-        rotor_section(middle, mid_curves, [X_FRACTION*middle["ba_mm"], MID_OFFSET], MID_DIAMETER, (-1, 1)),
+        rotor_section(middle, mid_curves, [X_FRACTION*middle["ba_mm"], MID_OFFSET], MID_DIAMETER, (-1, 4)),
         rotor_section(tip, tip_curves, [TIP_FRACTION*tip["ba_mm"], TIP_OFFSET], TIP_DIAMETER, (-1, 1)),
     ]
     rotor_rows = [section["row"] for section in sections[3:]]

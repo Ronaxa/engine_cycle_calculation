@@ -47,7 +47,7 @@ def build_current_sections():
     sections[:3] = [stator_section(s["row"], w, p) for s, w, p in zip(sections[:3], WIDTHS, SHAPES)]
     np.testing.assert_allclose([s["row"]["measured_gap_mm"] for s in sections[:3]],
                                [4.4512, 5.4264, 7.4461], atol=1e-4, rtol=0)
-    for section, wall_indices in ((sections[3], (0, 4)), (sections[4], (0, 3))):
+    for section, wall_indices in ((sections[3], (0, 4)), (sections[4], (2, 7))):
         row = section["row"]
         center = Point(row["display_circle_center_mm"])
         contacts = []
@@ -118,8 +118,4 @@ if __name__ == "__main__":
 def export_current_cdw():
     from sheet_1 import build_sheet_1_cdw
     data = sheet_parameters(*build_current_sections(), note=NOTE)
-    return build_sheet_1_cdw(data, Path(__file__).resolve().parents[2]/"output"/"CDW"/"Лопатки_A1_35_55.cdw")
-
-
-
-
+    return build_sheet_1_cdw(data, Path(__file__).resolve().parents[2]/"output"/"CDW"/"Лопатки_A1_exp.cdw")
