@@ -1,7 +1,8 @@
 import os,sys,json,math
 from pathlib import Path
-for name in ['codex_wang_deps','codex_turbine_scipy']:
- sys.path.insert(0,str(Path(os.environ['TEMP'])/name))
+if os.environ.get('TEMP'):
+    for name in ['codex_wang_deps', 'codex_turbine_scipy']:
+        sys.path.insert(0, str(Path(os.environ['TEMP']) / name))
 import numpy as np
 from shapely.geometry import Polygon
 from shapely.affinity import translate
