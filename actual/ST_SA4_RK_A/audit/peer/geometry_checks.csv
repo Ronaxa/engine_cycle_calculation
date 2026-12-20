@@ -1,0 +1,11 @@
+﻿венец,h%,вписанные круги,нет пересечений,угол горла,толщина выходной кромки,местная диффузорность,максимальная толщина,толщина тела без пережатия,относительный шаг,затылочный угол
+СА,0,True,True,True,False,True,False,True,True,True
+СА,25,True,True,True,False,True,False,True,True,False
+СА,50,True,True,True,False,True,False,True,True,False
+СА,75,True,True,True,False,True,False,True,True,False
+СА,100,True,True,True,False,True,True,True,True,False
+РК,0,True,True,True,False,False,False,True,True,True
+РК,25,True,True,True,False,False,False,True,False,True
+РК,50,True,True,True,False,True,False,True,False,True
+РК,75,True,True,True,False,True,False,True,True,True
+РК,100,True,True,True,False,True,False,True,True,False
