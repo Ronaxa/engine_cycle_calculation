@@ -92,7 +92,7 @@ def sheet(df,shapes,cascade=False):
         fig.text(x,y,s,ha=align,va='center',color=c,fontsize=size,weight='bold' if bold else 'normal')
     def fmt(x):return f'{x:.2f}'.replace('.',',')
     label(.04,.953,'Силовая турбина   /   '+('Межлопаточные каналы' if cascade else 'Профили лопаток'),24,ink,True,'left')
-    label(.96,.953,'СА  31     •     РК  42     /     мм',15,muted,True,'right')
+    label(.96,.953,f"СА  {int(df.iloc[0].get('Z',31))}     •     РК  {int(df.iloc[-1].get('Z',42))}     /     мм",15,muted,True,'right')
     for j,title in enumerate(['Втулка   /   0 %','Середина   /   50 %','Периферия   /   100 %']):
         label(.221+j*.302,.889,title,16,ink,True)
     for k in range(2):
